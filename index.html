@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clube de Estudos</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+      color: #333;
+    }
+    header {
+      background: #4CAF50;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+    nav {
+      background: #333;
+      display: flex;
+      justify-content: center;
+    }
+    nav a {
+      color: white;
+      padding: 14px 20px;
+      text-decoration: none;
+      display: block;
+    }
+    nav a:hover {
+      background: #575757;
+    }
+    section {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      color: #4CAF50;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #333;
+      color: white;
+      margin-top: 20px;
+    }
+    .card {
+      background: white;
+      padding: 15px;
+      margin: 10px 0;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Clube de Estudos</h1>
+    <p>Aprender juntos é mais divertido!</p>
+  </header>
+
+  <nav>
+    <a href="#materiais">Materiais</a>
+    <a href="#agenda">Agenda</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <section id="materiais">
+    <h2>📚 Materiais de Estudo</h2>
+    <div class="card">📖 <a href="#">Resumo de Matemática</a></div>
+    <div class="card">📘 <a href="#">PDF de História</a></div>
+    <div class="card">🔗 <a href="#">Link para vídeo de Ciências</a></div>
+  </section>
+
+  <section id="agenda">
+    <h2>📅 Agenda de Encontros</h2>
+    <div class="card">Quarta-feira - 14h: Estudo de Matemática</div>
+    <div class="card">Sexta-feira - 16h: Grupo de Leitura</div>
+    <div class="card">Domingo - 10h: Revisão de Ciências</div>
+  </section>
+
+  <section id="contato">
+    <h2>💬 Contato</h2>
+    <p>Deixe sua mensagem ou sugestão:</p>
+    <form>
+      <input type="text" placeholder="Seu nome" style="width:100%;padding:10px;margin:5px 0;">
+      <textarea placeholder="Sua mensagem" style="width:100%;padding:10px;margin:5px 0;"></textarea>
+      <button type="submit" style="background:#4CAF50;color:white;padding:10px 20px;border:none;border-radius:5px;">Enviar</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Clube de Estudos</p>
+  </footer>
+
+</body>
+</html>
